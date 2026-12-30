@@ -1,44 +1,51 @@
-## **ShopEase – E-commerce Website Project Plan**
+# ShopEase – E-Commerce Website Plan
 
-**Project Name:** ShopEase
+## Project Overview
+ShopEase is an online chocolate shopping website where customers can browse, search, view and purchase different types of chocolates.
 
-**Objective:** To develop an online shopping website where customers can browse products, search, add products to cart, and place orders.
+## Pages to Be Created
 
-### **1. Technologies Used**
+### 1. Home Page
+- Create a navigation bar with ShopEase logo.
+- Add Home, Products, About, Contact and Cart links.
+- Create a welcome banner with a Shop Now button.
+- Display featured chocolate products.
+- Show product name, price and View Details button.
+- Add a footer with Privacy Policy and Terms of Service.
 
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Vite
-- Git and GitHub
+### 2. Product Listing Page
+- Display the heading "Our Chocolate Collection".
+- Add a search bar to search chocolates.
+- Add category filters:
+  - All
+  - Dark
+  - Milk
+  - Truffles
+  - Gifts
+- Display chocolate products in a grid layout.
+- Show product image, name and price.
+- Add a View Details button for each product.
 
-### **2. Main Features**
+### 3. Product Details Page
+- Display product main image and thumbnails.
+- Show product name and price.
+- Display product rating and description.
+- Show product quantity selector.
+- Add Add to Cart and Buy Now buttons.
+- Include Ingredients, Delivery Info and Customer Reviews.
 
-1. Product Listing
-2. Search and Filter
-3. Product Details
-4. Shopping Cart
-5. Checkout
-6. Order History
+## Design Requirements
+- Simple and clean user interface.
+- Use a consistent layout across all pages.
+- Use white and light grey backgrounds.
+- Use clear fonts and readable text.
+- Make the website responsive for desktop and mobile devices.
 
-### **3. Development Plan**
+## Technologies
+- Figma – UI Wireframe Design
+- HTML – Website Structure
+- CSS – Website Styling
+- JavaScript – Website Functionality
 
-| Week   | Task                         |
-| ------ | ---------------------------- |
-| Week 1 | Setup and GitHub             |
-| Week 2 | Product listing              |
-| Week 3 | Search and filters           |
-| Week 4 | Product details              |
-| Week 5 | Shopping cart                |
-| Week 6 | Checkout                     |
-| Week 7 | Order history                |
-| Week 8 | Testing and final deployment |
-
-### **4. Expected Outcome**
-
-A simple, user-friendly e-commerce website that allows customers to view products, add items to their cart, and place orders online.
-
-### **5. Project Goal**
-
-To build a responsive and easy-to-use online shopping platform using React.js.
+## Project Goal
+To create a user-friendly chocolate e-commerce website that allows customers to easily browse products and purchase their favourite chocolates online.
